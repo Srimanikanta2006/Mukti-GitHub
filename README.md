@@ -17,26 +17,26 @@ Each participant is assigned a specific number (and a secret word by the organiz
 ## 📜 The Secret Sentence
 
 <!-- MUKTI-SENTENCE-START -->
-1. 1
-2. 2
-3. 3
-4. 4
-5. 5
-6. 6
+1. As
+2. the
+3. MUKTI
+4. event
+5. comes
+6. to
 7. a
-8. 8
-9. 9
-10. 10
-11. 11
-12. 12
-13. 13
-14. 14
-15. 15
-16. 16
-17. 17
-18. 18
-19. 19
-20. 20
+8. close
+9. we
+10. celebrate
+11. the
+12. contributions
+13. made
+14. today
+15. and
+16. the
+17. people
+18. ideas
+19. and
+20. spirit
 21. 21
 22. 22
 23. 23
