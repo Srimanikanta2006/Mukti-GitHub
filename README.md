@@ -17,7 +17,7 @@ Each participant is assigned a specific number (and a secret word by the organiz
 ## 📜 The Secret Sentence
 
 <!-- MUKTI-SENTENCE-START -->
-1. 1
+1. As
 2. 2
 3. 3
 4. 4
